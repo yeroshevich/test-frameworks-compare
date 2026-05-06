@@ -1,0 +1,44 @@
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.panel {
+  margin-top: 1.5rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 0.65rem;
+  border: 1px solid #d0d5dd;
+  background: #fff;
+}
+
+.button {
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 0.35rem;
+  background: #7c3aed;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hint {
+  margin: 0.75rem 0 0;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.success {
+  margin: 0.75rem 0 0;
+  padding: 0.65rem 0.75rem;
+  border-radius: 0.45rem;
+  background: #ecfdf3;
+  color: #027a48;
+  font-weight: 600;
+}

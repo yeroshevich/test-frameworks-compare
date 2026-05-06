@@ -1,0 +1,22 @@
+.page {
+  min-height: 100vh;
+  padding: 1.25rem;
+  background: #eef2ff;
+}
+
+.title {
+  margin: 0 0 0.5rem;
+}
+
+.lead {
+  margin: 0 0 1rem;
+  color: #3730a3;
+}
+
+.iframe {
+  width: min(100%, 40rem);
+  min-height: 12rem;
+  border: 1px solid #c7d2fe;
+  border-radius: 0.5rem;
+  background: #fff;
+}

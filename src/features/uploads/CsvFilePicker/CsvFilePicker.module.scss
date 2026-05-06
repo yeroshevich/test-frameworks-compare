@@ -1,0 +1,18 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.fileInput {
+  font-size: 0.95rem;
+}
+
+.error {
+  color: #b42318;
+  font-size: 0.85rem;
+}

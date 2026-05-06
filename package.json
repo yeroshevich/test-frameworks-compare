@@ -1,0 +1,48 @@
+{
+  "name": "erptest",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:e2e": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test:playwright": "playwright test",
+    "test:cypress": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"cypress run\"",
+    "test:cypress:core": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"cypress run --spec cypress/e2e/scenario-flow.cy.js\"",
+    "test:selenium": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"node tests/e2e/selenium/scenario-flow.mjs\"",
+    "test:cypress:iframe": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"cypress run --spec cypress/e2e/iframe-nested.cy.js\"",
+    "test:cypress:tabs": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"cypress run --spec cypress/e2e/tabs-new-window.cy.js\"",
+    "test:selenium:iframe": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"node tests/e2e/selenium/iframe-nested.mjs\"",
+    "test:selenium:tabs": "start-server-and-test dev:e2e http://127.0.0.1:5173 \"node tests/e2e/selenium/tabs-new-window.mjs\"",
+    "test:e2e": "npm run test:playwright && npm run test:cypress && npm run test:selenium",
+    "metrics:collect": "node scripts/collect-e2e-metrics.mjs",
+    "metrics:dashboard": "node scripts/render-metrics-dashboard.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.14.0",
+    "sass": "^1.99.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "cypress": "^14.5.0",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "selenium-webdriver": "^4.35.0",
+    "start-server-and-test": "^2.0.12",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.0",
+    "vite": "^5.4.21"
+  }
+}

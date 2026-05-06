@@ -1,0 +1,23 @@
+.wrap {
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.button {
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.35rem;
+  border: 1px solid #1f4b99;
+  background: #fff;
+  cursor: pointer;
+}
+
+.result {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+  color: #027a48;
+}
